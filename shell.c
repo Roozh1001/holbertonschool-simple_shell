@@ -21,6 +21,9 @@ int execute(char *line, char *name, int count)
 	while (i < 62 && args[i] != NULL)
 		args[++i] = strtok(NULL, " \t\n");
 	args[i] = NULL;
+    	status = run_builtin(args);
+	if (status != -2)
+		return (status);
 	path = find_path(args[0]);
 	if (path == NULL)
 	{

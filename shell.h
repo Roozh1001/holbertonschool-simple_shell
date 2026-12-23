@@ -12,5 +12,6 @@ extern char **environ;
 
 int execute(char *line, char *name, int count);
 char *find_path(char *cmd);
+int run_builtin(char **args);
 
 #endif /* SHELL_H */
